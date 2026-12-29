@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: GualtieriDev.Taskmon
+PackageVersion: 0.9.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: taskmon.exe
+  PortableCommandAlias: taskmon
+Commands:
+- taskmon
+ArchiveBinariesDependOnPath: true
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/exequiel-gualtieri/rust-terminal-task-monitor/releases/download/v0.9.0/taskmon-v0.9.0-windows-x64.zip
+  InstallerSha256: E85BABBCEDF188C22A6689E866EDD6C607B6DFA56ED64A216F6B7058A816AD12
+ManifestType: installer
+ManifestVersion: 1.12.0
+ReleaseDate: 2026-12-28
